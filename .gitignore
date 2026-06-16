@@ -1,0 +1,48 @@
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Data files (optional but recommended) ---
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zip
+
+# --- Model artifacts ---
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.sav
+
+# --- Logs ---
+*.log
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+
+# --- PDF files ---
+*.pdf
